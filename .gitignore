@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+*.tsv
+*.csv
+anki_media/
+out*.tsv
+words*.txt
+tokens_out/
+toefl*.txt
